@@ -1,0 +1,4 @@
+id,routeId,stationCode,totalMeter,latitude,longitude
+stake_001,route_001,LK0+000,0,39.915,116.404
+stake_002,route_001,LK0+100,100,39.916,116.405
+stake_003,route_001,LK0+200,200,39.917,116.406

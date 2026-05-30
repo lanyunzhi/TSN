@@ -1,0 +1,3 @@
+id,tunnelId,routeId,type,stationCode,latitude,longitude
+facility_001,tunnel_001,route_001,camera,LK0+230,39.918,116.407
+facility_002,tunnel_001,route_001,infoBoard,LK0+238,39.919,116.408
